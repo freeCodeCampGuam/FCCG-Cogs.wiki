@@ -1,6 +1,6 @@
-### A collaborative window into your favorite LiveCoding environments.
+Live Code music in Discord by yourself or with any number of your buddies! 
 
-Live Code music in Discord by yourself or with any number of your buddies!  
+### A collaborative window into your favorite LiveCoding environments. 
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=bvDa0MHIK2c
 " target="_blank"><img src="http://img.youtube.com/vi/bvDa0MHIK2c/0.jpg" 
